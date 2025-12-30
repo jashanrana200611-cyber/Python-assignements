@@ -1,0 +1,10 @@
+list=["A","B","C","A","A","C","D","A","B","C","A","A","C","D"]
+list.count("A")
+print(list.count("A"))
+list.count("C")
+print(list.count("C"))
+list.count("D")
+list.count("B")
+print("The count of D is",list.count("D"),"\nThe count of B is",list.count("B"))
+list.sort()
+print("The sorted list is",list)
